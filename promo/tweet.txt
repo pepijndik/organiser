@@ -1,0 +1,3 @@
+I built Organiser: a free, open source Mac app that tidies your photos and documents with a local AI. It finds duplicates and blurry shots, builds albums, and cleans up your phone. Nothing leaves your computer, nothing is deleted without your OK.
+
+https://github.com/pepijndik/organiser

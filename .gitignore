@@ -1,0 +1,6 @@
+/target
+/dist
+# Local screenshots from development (may show local paths).
+/shots
+.DS_Store
+*.safetensors

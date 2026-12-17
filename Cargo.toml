@@ -1,0 +1,55 @@
+[package]
+name = "organiser"
+version = "0.1.0"
+edition = "2021"
+description = "Organise photos, videos and documents: tags, albums and safe cleanup suggestions."
+license = "MIT"
+repository = "https://github.com/pepijndik/organiser"
+readme = "README.md"
+
+[lib]
+name = "organiser"
+path = "src/lib.rs"
+
+[[bin]]
+name = "organiser"
+path = "src/main.rs"
+
+[dependencies]
+eframe = { version = "0.38", default-features = false, features = ["default_fonts", "glow"] }
+egui_extras = { version = "0.38", default-features = false }
+image = { version = "0.25", default-features = false, features = ["jpeg", "png", "gif", "webp", "bmp", "tiff"] }
+walkdir = "2"
+kamadak-exif = "0.6"
+directories = "6"
+ureq = { version = "2", features = ["json"] }
+base64 = "0.22"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+chrono = { version = "0.4", features = ["serde"] }
+rayon = "1"
+futures = "0.3"
+candle-core = "0.11"
+candle-nn = "0.11"
+candle-transformers = "0.11"
+tokenizers = { version = "0.22", default-features = false, features = ["onig"] }
+
+[target.'cfg(unix)'.dependencies]
+libc = "0.2"
+
+[target.'cfg(not(target_os = "android"))'.dependencies]
+rfd = "0.18"
+trash = "5"
+mtp-rs = "0.33"
+
+[target.'cfg(target_os = "macos")'.dependencies]
+winit = { version = "0.30", default-features = false }
+
+[dev-dependencies]
+mtp-rs = { version = "0.33", features = ["virtual-device"] }
+
+[profile.dev]
+opt-level = 1
+
+[profile.dev.package."*"]
+opt-level = 3
