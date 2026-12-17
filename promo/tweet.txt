@@ -1,3 +1,9 @@
-I built Organiser: a free, open source Mac app that tidies your photos and documents with a local AI. It finds duplicates and blurry shots, builds albums, and cleans up your phone. Nothing leaves your computer, nothing is deleted without your OK.
+English:
+I built Organiser, a free Mac app that tidies your photos with a local AI: duplicates, blurry shots, albums and phone clean up. Nothing leaves your computer.
+
+https://github.com/pepijndik/organiser
+
+Nederlands:
+Ik heb Organiser gemaakt: een gratis Mac app die je foto's opruimt met lokale AI. Dubbele en wazige foto's, albums en je telefoon. Alles blijft op je computer.
 
 https://github.com/pepijndik/organiser
